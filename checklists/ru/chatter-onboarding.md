@@ -28,4 +28,4 @@
 
 ---
 
-От команды [Leeward](https://leewardworks.com/ru/). Подробнее: [как найти и нанять чатеров онлифанс](https://leewardwork.com/ru/blog/hire-onlyfans-chatters/), [как ввести нового чатера в работу без созвонов](https://leewardwork.com/ru/blog/onboard-onlyfans-chatters/) и [кто такой чатер онлифанс](https://leewardwork.com/ru/blog/what-is-onlyfans-chatter/).
+От команды [Leeward](https://leewardworks.com/ru/). Подробнее: [как найти и нанять чатеров онлифанс](https://leewardworks.com/ru/blog/hire-onlyfans-chatters/), [как ввести нового чатера в работу без созвонов](https://leewardworks.com/ru/blog/onboard-onlyfans-chatters/) и [кто такой чатер онлифанс](https://leewardworks.com/ru/blog/what-is-onlyfans-chatter/).

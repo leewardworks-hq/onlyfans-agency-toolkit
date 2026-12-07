@@ -24,4 +24,4 @@
 
 ---
 
-От команды [Leeward](https://leewardworks.com/ru/), программы для агентств онлифанс и Fansly. Подробнее: [OFM: что это и как работает агентство онлифанс](https://leewardwork.com/ru/blog/ofm-what-is-it/).
+От команды [Leeward](https://leewardworks.com/ru/), программы для агентств онлифанс и Fansly. Подробнее: [OFM: что это и как работает агентство онлифанс](https://leewardworks.com/ru/blog/ofm-what-is-it/).

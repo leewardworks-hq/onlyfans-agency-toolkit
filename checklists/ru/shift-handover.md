@@ -34,4 +34,4 @@
 
 ---
 
-От команды [Leeward](https://leewardworks.com/ru/). Подробнее: [смены чатеров: график, кто на смене и как передать смену](https://leewardwork.com/ru/blog/chatter-shifts/).
+От команды [Leeward](https://leewardworks.com/ru/). Подробнее: [смены чатеров: график, кто на смене и как передать смену](https://leewardworks.com/ru/blog/chatter-shifts/).

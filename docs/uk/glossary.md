@@ -24,4 +24,4 @@
 
 ---
 
-Від команди [Leeward](https://leewardworks.com/uk/), програми для агенцій онліфанс і Fansly. Детальніше: [OFM: що це і як працює агенція онліфанс](https://leewardwork.com/uk/blog/ofm-what-is-it/).
+Від команди [Leeward](https://leewardworks.com/uk/), програми для агенцій онліфанс і Fansly. Детальніше: [OFM: що це і як працює агенція онліфанс](https://leewardworks.com/uk/blog/ofm-what-is-it/).

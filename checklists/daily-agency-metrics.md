@@ -28,4 +28,4 @@ If you find out about a bad day from the end-of-week report, the money is alread
 
 ---
 
-From the team behind [Leeward](https://leewardworks.com/). Longer version: [Which agency numbers to check every day](https://leewardwork.com/blog/agency-daily-metrics/).
+From the team behind [Leeward](https://leewardworks.com/). Longer version: [Which agency numbers to check every day](https://leewardworks.com/blog/agency-daily-metrics/).

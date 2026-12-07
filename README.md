@@ -50,11 +50,11 @@ MIT license: use it, copy it, change it, including in your agency. Pull requests
 Made by the team behind [Leeward](https://leewardworks.com/), a desktop CRM for OnlyFans and Fansly agencies: fan chats across all models, chatter shifts in real time, payroll and agency analytics.
 
 More detail in our articles:
-- [Which agency numbers to check every day](https://leewardwork.com/blog/agency-daily-metrics/)
-- [Chatter shifts: the schedule and the handover](https://leewardwork.com/blog/chatter-shifts/)
-- [How to pay OnlyFans chatters](https://leewardwork.com/blog/how-to-pay-onlyfans-chatters/)
-- [Onboarding new chatters](https://leewardwork.com/blog/onboard-onlyfans-chatters/)
-- [What an OnlyFans chatter does](https://leewardwork.com/blog/what-is-onlyfans-chatter/)
+- [Which agency numbers to check every day](https://leewardworks.com/blog/agency-daily-metrics/)
+- [Chatter shifts: the schedule and the handover](https://leewardworks.com/blog/chatter-shifts/)
+- [How to pay OnlyFans chatters](https://leewardworks.com/blog/how-to-pay-onlyfans-chatters/)
+- [Onboarding new chatters](https://leewardworks.com/blog/onboard-onlyfans-chatters/)
+- [What an OnlyFans chatter does](https://leewardworks.com/blog/what-is-onlyfans-chatter/)
 
 ### На русском
 
@@ -66,7 +66,7 @@ More detail in our articles:
 - [словарь агентства](docs/ru/glossary.md);
 - шаблоны зарплаты и графика смен — в папке [`templates`](templates/) (на английском).
 
-Статьи на русском — в [блоге Leeward](https://leewardwork.com/ru/blog/).
+Статьи на русском — в [блоге Leeward](https://leewardworks.com/ru/blog/).
 
 ### Українською
 
@@ -78,4 +78,4 @@ More detail in our articles:
 - [словник агенції](docs/uk/glossary.md);
 - шаблони зарплати й графіка змін — у папці [`templates`](templates/) (англійською).
 
-Статті українською — у [блозі Leeward](https://leewardwork.com/uk/blog/).
+Статті українською — у [блозі Leeward](https://leewardworks.com/uk/blog/).

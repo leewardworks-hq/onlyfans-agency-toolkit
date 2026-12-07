@@ -28,4 +28,4 @@
 
 ---
 
-От команды [Leeward](https://leewardworks.com/ru/). Подробнее: [какие цифры агентства смотреть каждый день](https://leewardwork.com/ru/blog/agency-daily-metrics/).
+От команды [Leeward](https://leewardworks.com/ru/). Подробнее: [какие цифры агентства смотреть каждый день](https://leewardworks.com/ru/blog/agency-daily-metrics/).

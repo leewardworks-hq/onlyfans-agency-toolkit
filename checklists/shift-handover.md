@@ -34,4 +34,4 @@ Outgoing chatter: ______   Incoming chatter: ______
 
 ---
 
-From the team behind [Leeward](https://leewardworks.com/). More: [Chatter shifts: the schedule and the handover](https://leewardwork.com/blog/chatter-shifts/).
+From the team behind [Leeward](https://leewardworks.com/). More: [Chatter shifts: the schedule and the handover](https://leewardworks.com/blog/chatter-shifts/).

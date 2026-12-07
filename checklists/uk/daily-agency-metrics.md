@@ -28,4 +28,4 @@
 
 ---
 
-Від команди [Leeward](https://leewardworks.com/uk/). Детальніше: [які цифри агенції дивитися щодня](https://leewardwork.com/uk/blog/agency-daily-metrics/).
+Від команди [Leeward](https://leewardworks.com/uk/). Детальніше: [які цифри агенції дивитися щодня](https://leewardworks.com/uk/blog/agency-daily-metrics/).

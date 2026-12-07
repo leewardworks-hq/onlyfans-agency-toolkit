@@ -28,4 +28,4 @@ Every new person asks the same questions in their first week. Answer them once, 
 
 ---
 
-From the team behind [Leeward](https://leewardworks.com/). More: [Onboarding new chatters](https://leewardwork.com/blog/onboard-onlyfans-chatters/) and [What an OnlyFans chatter does](https://leewardwork.com/blog/what-is-onlyfans-chatter/).
+From the team behind [Leeward](https://leewardworks.com/). More: [Onboarding new chatters](https://leewardworks.com/blog/onboard-onlyfans-chatters/) and [What an OnlyFans chatter does](https://leewardworks.com/blog/what-is-onlyfans-chatter/).

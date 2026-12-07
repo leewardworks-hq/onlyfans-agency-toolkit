@@ -34,4 +34,4 @@
 
 ---
 
-Від команди [Leeward](https://leewardworks.com/uk/). Детальніше: [зміни чатерів: графік, хто на зміні і як передати зміну](https://leewardwork.com/uk/blog/chatter-shifts/).
+Від команди [Leeward](https://leewardworks.com/uk/). Детальніше: [зміни чатерів: графік, хто на зміні і як передати зміну](https://leewardworks.com/uk/blog/chatter-shifts/).
